@@ -1,0 +1,754 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Margherita Pizza",
+    "cuisine": "Italian",
+    "difficulty": "Easy",
+    "cookingTime": 25,
+    "servings": 4,
+    "ingredients": ["pizza dough", "tomato sauce", "mozzarella cheese", "fresh basil", "olive oil", "salt"],
+    "substitutions": {
+      "mozzarella cheese": ["provolone cheese", "cheddar cheese"],
+      "pizza dough": ["flatbread", "naan bread"]
+    },
+    "dietaryTags": ["vegetarian"],
+    "steps": [
+      "Preheat oven to 475°F (245°C)",
+      "Roll out pizza dough on a floured surface",
+      "Spread tomato sauce evenly over the dough",
+      "Add mozzarella cheese on top",
+      "Bake for 12-15 minutes until crust is golden",
+      "Remove from oven and top with fresh basil and olive oil"
+    ],
+    "nutrition": {
+      "calories": 285,
+      "protein": 12,
+      "carbs": 36,
+      "fat": 10,
+      "fiber": 2
+    },
+    "image": "🍕"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Stir Fry",
+    "cuisine": "Asian",
+    "difficulty": "Medium",
+    "cookingTime": 20,
+    "servings": 4,
+    "ingredients": ["chicken breast", "soy sauce", "bell peppers", "onion", "garlic", "ginger", "vegetable oil", "cornstarch", "rice"],
+    "substitutions": {
+      "chicken breast": ["tofu", "shrimp", "beef strips"],
+      "soy sauce": ["tamari", "coconut aminos"]
+    },
+    "dietaryTags": ["gluten-free-option", "high-protein"],
+    "steps": [
+      "Cut chicken into bite-sized pieces and marinate in soy sauce",
+      "Heat oil in a wok or large pan over high heat",
+      "Stir-fry chicken until golden brown, remove and set aside",
+      "Add vegetables and stir-fry for 3-4 minutes",
+      "Return chicken to pan, add sauce mixture",
+      "Cook until sauce thickens, serve over rice"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 32,
+      "carbs": 42,
+      "fat": 8,
+      "fiber": 3
+    },
+    "image": "🍛"
+  },
+  {
+    "id": 3,
+    "name": "Vegetarian Buddha Bowl",
+    "cuisine": "International",
+    "difficulty": "Easy",
+    "cookingTime": 30,
+    "servings": 2,
+    "ingredients": ["quinoa", "chickpeas", "sweet potato", "spinach", "avocado", "tahini", "lemon juice", "olive oil"],
+    "substitutions": {
+      "quinoa": ["brown rice", "couscous"],
+      "chickpeas": ["black beans", "lentils"],
+      "tahini": ["peanut butter", "almond butter"]
+    },
+    "dietaryTags": ["vegan", "vegetarian", "gluten-free", "high-protein"],
+    "steps": [
+      "Cook quinoa according to package instructions",
+      "Roast sweet potato cubes at 400°F for 25 minutes",
+      "Heat chickpeas with spices in a pan",
+      "Prepare tahini dressing with lemon juice and water",
+      "Arrange quinoa, vegetables, and chickpeas in bowls",
+      "Top with avocado and drizzle with dressing"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 18,
+      "carbs": 65,
+      "fat": 22,
+      "fiber": 15
+    },
+    "image": "🥗"
+  },
+  {
+    "id": 4,
+    "name": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "cookingTime": 20,
+    "servings": 4,
+    "ingredients": ["spaghetti", "bacon", "eggs", "parmesan cheese", "black pepper", "garlic", "salt"],
+    "substitutions": {
+      "bacon": ["pancetta", "guanciale", "turkey bacon"],
+      "spaghetti": ["linguine", "fettuccine"]
+    },
+    "dietaryTags": ["high-protein"],
+    "steps": [
+      "Cook spaghetti in salted boiling water",
+      "Fry bacon until crispy, reserve some fat",
+      "Beat eggs with grated parmesan and black pepper",
+      "Drain pasta, toss with bacon and reserved fat",
+      "Remove from heat and quickly stir in egg mixture",
+      "Serve immediately with extra parmesan"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 28,
+      "carbs": 65,
+      "fat": 22,
+      "fiber": 3
+    },
+    "image": "🍝"
+  },
+  {
+    "id": 5,
+    "name": "Grilled Salmon with Asparagus",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "cookingTime": 15,
+    "servings": 2,
+    "ingredients": ["salmon fillets", "asparagus", "lemon", "olive oil", "garlic", "dill", "salt", "black pepper"],
+    "substitutions": {
+      "salmon": ["trout", "cod", "halibut"],
+      "asparagus": ["green beans", "broccoli"]
+    },
+    "dietaryTags": ["gluten-free", "high-protein", "low-carb", "keto"],
+    "steps": [
+      "Preheat grill to medium-high heat",
+      "Season salmon with salt, pepper, and dill",
+      "Toss asparagus with olive oil and garlic",
+      "Grill salmon skin-side down for 4-5 minutes",
+      "Flip and cook for another 3-4 minutes",
+      "Grill asparagus alongside for 5-7 minutes, serve with lemon"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 35,
+      "carbs": 8,
+      "fat": 16,
+      "fiber": 4
+    },
+    "image": "🐟"
+  },
+  {
+    "id": 6,
+    "name": "Veggie Tacos",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "cookingTime": 25,
+    "servings": 4,
+    "ingredients": ["tortillas", "black beans", "corn", "bell peppers", "avocado", "lime", "cilantro", "cumin", "chili powder"],
+    "substitutions": {
+      "black beans": ["pinto beans", "kidney beans"],
+      "tortillas": ["lettuce wraps", "hard taco shells"]
+    },
+    "dietaryTags": ["vegan", "vegetarian"],
+    "steps": [
+      "Sauté bell peppers with spices until tender",
+      "Heat black beans with cumin and chili powder",
+      "Warm tortillas in a dry pan",
+      "Add corn to the pepper mixture",
+      "Assemble tacos with beans, vegetables, and toppings",
+      "Garnish with avocado, lime, and cilantro"
+    ],
+    "nutrition": {
+      "calories": 310,
+      "protein": 12,
+      "carbs": 52,
+      "fat": 8,
+      "fiber": 12
+    },
+    "image": "🌮"
+  },
+  {
+    "id": 7,
+    "name": "Thai Green Curry",
+    "cuisine": "Thai",
+    "difficulty": "Medium",
+    "cookingTime": 35,
+    "servings": 4,
+    "ingredients": ["chicken breast", "green curry paste", "coconut milk", "bamboo shoots", "thai basil", "fish sauce", "sugar", "eggplant", "jasmine rice"],
+    "substitutions": {
+      "chicken breast": ["tofu", "shrimp", "vegetables"],
+      "fish sauce": ["soy sauce", "tamari"]
+    },
+    "dietaryTags": ["gluten-free-option", "dairy-free"],
+    "steps": [
+      "Cook jasmine rice according to package directions",
+      "Heat curry paste in a pan until fragrant",
+      "Add coconut milk and bring to simmer",
+      "Add chicken and cook for 10 minutes",
+      "Add vegetables and cook until tender",
+      "Stir in fish sauce, sugar, and thai basil before serving"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 28,
+      "carbs": 48,
+      "fat": 20,
+      "fiber": 4
+    },
+    "image": "🍛"
+  },
+  {
+    "id": 8,
+    "name": "Greek Salad",
+    "cuisine": "Greek",
+    "difficulty": "Easy",
+    "cookingTime": 10,
+    "servings": 4,
+    "ingredients": ["cucumber", "tomatoes", "red onion", "feta cheese", "kalamata olives", "olive oil", "lemon juice", "oregano"],
+    "substitutions": {
+      "feta cheese": ["goat cheese", "mozzarella"],
+      "kalamata olives": ["black olives", "green olives"]
+    },
+    "dietaryTags": ["vegetarian", "gluten-free", "low-carb"],
+    "steps": [
+      "Chop cucumber, tomatoes, and red onion",
+      "Combine vegetables in a large bowl",
+      "Add olives and crumbled feta cheese",
+      "Whisk together olive oil, lemon juice, and oregano",
+      "Pour dressing over salad and toss gently",
+      "Let sit for 5 minutes before serving"
+    ],
+    "nutrition": {
+      "calories": 180,
+      "protein": 6,
+      "carbs": 10,
+      "fat": 14,
+      "fiber": 3
+    },
+    "image": "🥗"
+  },
+  {
+    "id": 9,
+    "name": "Beef Tacos",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "cookingTime": 20,
+    "servings": 4,
+    "ingredients": ["ground beef", "taco seasoning", "tortillas", "lettuce", "tomatoes", "cheddar cheese", "sour cream", "onion"],
+    "substitutions": {
+      "ground beef": ["ground turkey", "ground chicken", "plant-based meat"],
+      "cheddar cheese": ["monterey jack", "queso fresco"]
+    },
+    "dietaryTags": ["high-protein"],
+    "steps": [
+      "Brown ground beef in a large skillet",
+      "Add taco seasoning and water, simmer until thickened",
+      "Warm tortillas in microwave or on stovetop",
+      "Chop lettuce, tomatoes, and onion",
+      "Assemble tacos with beef and toppings",
+      "Serve with sour cream and cheese"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 26,
+      "carbs": 35,
+      "fat": 20,
+      "fiber": 4
+    },
+    "image": "🌮"
+  },
+  {
+    "id": 10,
+    "name": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "difficulty": "Hard",
+    "cookingTime": 40,
+    "servings": 4,
+    "ingredients": ["arborio rice", "mushrooms", "white wine", "vegetable broth", "parmesan cheese", "butter", "onion", "garlic", "thyme"],
+    "substitutions": {
+      "arborio rice": ["carnaroli rice", "short grain rice"],
+      "white wine": ["vegetable broth", "white wine vinegar"]
+    },
+    "dietaryTags": ["vegetarian", "gluten-free"],
+    "steps": [
+      "Sauté onion and garlic in butter until soft",
+      "Add mushrooms and cook until browned",
+      "Stir in rice and toast for 2 minutes",
+      "Add wine and stir until absorbed",
+      "Add warm broth one ladle at a time, stirring constantly",
+      "When rice is creamy, stir in parmesan and butter"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 12,
+      "carbs": 58,
+      "fat": 10,
+      "fiber": 3
+    },
+    "image": "🍚"
+  },
+  {
+    "id": 11,
+    "name": "Chicken Caesar Salad",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "cookingTime": 20,
+    "servings": 2,
+    "ingredients": ["chicken breast", "romaine lettuce", "parmesan cheese", "croutons", "caesar dressing", "lemon juice", "garlic", "olive oil"],
+    "substitutions": {
+      "chicken breast": ["grilled shrimp", "tofu", "salmon"],
+      "croutons": ["chickpeas", "nuts"]
+    },
+    "dietaryTags": ["high-protein", "low-carb-option"],
+    "steps": [
+      "Season and grill chicken breast until cooked through",
+      "Let chicken rest, then slice into strips",
+      "Wash and chop romaine lettuce",
+      "Toss lettuce with caesar dressing",
+      "Top with chicken, parmesan, and croutons",
+      "Garnish with lemon wedges"
+    ],
+    "nutrition": {
+      "calories": 450,
+      "protein": 38,
+      "carbs": 22,
+      "fat": 24,
+      "fiber": 4
+    },
+    "image": "🥗"
+  },
+  {
+    "id": 12,
+    "name": "Vegetable Stir Fry with Tofu",
+    "cuisine": "Asian",
+    "difficulty": "Easy",
+    "cookingTime": 25,
+    "servings": 4,
+    "ingredients": ["tofu", "broccoli", "bell peppers", "carrots", "soy sauce", "ginger", "garlic", "sesame oil", "rice"],
+    "substitutions": {
+      "tofu": ["tempeh", "seitan", "edamame"],
+      "soy sauce": ["tamari", "coconut aminos"]
+    },
+    "dietaryTags": ["vegan", "vegetarian", "dairy-free", "high-protein"],
+    "steps": [
+      "Press tofu and cut into cubes",
+      "Pan-fry tofu until golden on all sides",
+      "Remove tofu and stir-fry vegetables in same pan",
+      "Mix soy sauce, ginger, garlic for sauce",
+      "Return tofu to pan with vegetables",
+      "Add sauce and cook for 2 minutes, serve over rice"
+    ],
+    "nutrition": {
+      "calories": 340,
+      "protein": 18,
+      "carbs": 48,
+      "fat": 10,
+      "fiber": 6
+    },
+    "image": "🍜"
+  },
+  {
+    "id": 13,
+    "name": "Lentil Soup",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Easy",
+    "cookingTime": 35,
+    "servings": 6,
+    "ingredients": ["red lentils", "carrots", "onion", "garlic", "vegetable broth", "cumin", "turmeric", "lemon juice", "olive oil"],
+    "substitutions": {
+      "red lentils": ["green lentils", "yellow lentils"],
+      "vegetable broth": ["chicken broth", "water with bouillon"]
+    },
+    "dietaryTags": ["vegan", "vegetarian", "gluten-free", "high-protein", "dairy-free"],
+    "steps": [
+      "Sauté onion, garlic, and carrots in olive oil",
+      "Add spices and toast for 30 seconds",
+      "Add lentils and vegetable broth",
+      "Bring to boil, then simmer for 25 minutes",
+      "Blend partially for creamy texture (optional)",
+      "Stir in lemon juice and serve hot"
+    ],
+    "nutrition": {
+      "calories": 220,
+      "protein": 14,
+      "carbs": 36,
+      "fat": 4,
+      "fiber": 16
+    },
+    "image": "🍲"
+  },
+  {
+    "id": 14,
+    "name": "Shrimp Scampi",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "cookingTime": 20,
+    "servings": 4,
+    "ingredients": ["shrimp", "linguine", "butter", "garlic", "white wine", "lemon juice", "parsley", "red pepper flakes"],
+    "substitutions": {
+      "shrimp": ["scallops", "chicken breast"],
+      "linguine": ["spaghetti", "angel hair pasta", "zucchini noodles"]
+    },
+    "dietaryTags": ["high-protein", "dairy-free-option"],
+    "steps": [
+      "Cook linguine according to package directions",
+      "Sauté garlic in butter until fragrant",
+      "Add shrimp and cook until pink",
+      "Add white wine and lemon juice, simmer",
+      "Toss pasta with shrimp and sauce",
+      "Garnish with parsley and red pepper flakes"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 28,
+      "carbs": 48,
+      "fat": 12,
+      "fiber": 2
+    },
+    "image": "🍤"
+  },
+  {
+    "id": 15,
+    "name": "Caprese Sandwich",
+    "cuisine": "Italian",
+    "difficulty": "Easy",
+    "cookingTime": 10,
+    "servings": 2,
+    "ingredients": ["ciabatta bread", "mozzarella cheese", "tomatoes", "fresh basil", "balsamic glaze", "olive oil", "salt", "black pepper"],
+    "substitutions": {
+      "ciabatta bread": ["sourdough", "baguette", "focaccia"],
+      "mozzarella cheese": ["burrata", "provolone"]
+    },
+    "dietaryTags": ["vegetarian"],
+    "steps": [
+      "Slice ciabatta bread in half horizontally",
+      "Drizzle olive oil on both sides",
+      "Layer sliced mozzarella and tomatoes",
+      "Add fresh basil leaves",
+      "Season with salt and pepper",
+      "Drizzle with balsamic glaze and serve"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 16,
+      "carbs": 42,
+      "fat": 16,
+      "fiber": 3
+    },
+    "image": "🥪"
+  },
+  {
+    "id": 16,
+    "name": "Beef and Broccoli",
+    "cuisine": "Asian",
+    "difficulty": "Medium",
+    "cookingTime": 25,
+    "servings": 4,
+    "ingredients": ["beef sirloin", "broccoli", "soy sauce", "oyster sauce", "garlic", "ginger", "cornstarch", "sesame oil", "rice"],
+    "substitutions": {
+      "beef sirloin": ["flank steak", "chicken breast", "pork tenderloin"],
+      "oyster sauce": ["hoisin sauce", "soy sauce"]
+    },
+    "dietaryTags": ["high-protein", "dairy-free"],
+    "steps": [
+      "Slice beef thinly against the grain",
+      "Marinate beef in soy sauce and cornstarch",
+      "Blanch broccoli in boiling water for 2 minutes",
+      "Stir-fry beef in hot oil until browned",
+      "Add garlic, ginger, and broccoli",
+      "Pour in sauce mixture and cook until thickened"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 32,
+      "carbs": 44,
+      "fat": 12,
+      "fiber": 4
+    },
+    "image": "🥦"
+  },
+  {
+    "id": 17,
+    "name": "Quinoa Stuffed Bell Peppers",
+    "cuisine": "International",
+    "difficulty": "Medium",
+    "cookingTime": 45,
+    "servings": 4,
+    "ingredients": ["bell peppers", "quinoa", "black beans", "corn", "tomato sauce", "onion", "garlic", "cumin", "cheddar cheese"],
+    "substitutions": {
+      "quinoa": ["rice", "couscous"],
+      "cheddar cheese": ["monterey jack", "omit for vegan"]
+    },
+    "dietaryTags": ["vegetarian", "gluten-free", "high-protein"],
+    "steps": [
+      "Cut tops off bell peppers and remove seeds",
+      "Cook quinoa according to package directions",
+      "Sauté onion and garlic, add beans, corn, and spices",
+      "Mix quinoa with vegetable mixture and tomato sauce",
+      "Stuff peppers with quinoa mixture",
+      "Top with cheese and bake at 375°F for 30 minutes"
+    ],
+    "nutrition": {
+      "calories": 340,
+      "protein": 16,
+      "carbs": 52,
+      "fat": 8,
+      "fiber": 12
+    },
+    "image": "🫑"
+  },
+  {
+    "id": 18,
+    "name": "French Onion Soup",
+    "cuisine": "French",
+    "difficulty": "Medium",
+    "cookingTime": 60,
+    "servings": 4,
+    "ingredients": ["onions", "beef broth", "butter", "white wine", "gruyere cheese", "baguette", "thyme", "bay leaf"],
+    "substitutions": {
+      "gruyere cheese": ["swiss cheese", "mozzarella"],
+      "beef broth": ["vegetable broth"]
+    },
+    "dietaryTags": ["vegetarian-option"],
+    "steps": [
+      "Slice onions thinly and caramelize in butter for 30-40 minutes",
+      "Add wine and scrape up browned bits",
+      "Add broth, thyme, and bay leaf, simmer for 20 minutes",
+      "Toast baguette slices",
+      "Ladle soup into oven-safe bowls",
+      "Top with bread and cheese, broil until golden and bubbly"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 14,
+      "carbs": 32,
+      "fat": 14,
+      "fiber": 4
+    },
+    "image": "🍲"
+  },
+  {
+    "id": 19,
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "difficulty": "Hard",
+    "cookingTime": 30,
+    "servings": 4,
+    "ingredients": ["rice noodles", "shrimp", "eggs", "bean sprouts", "peanuts", "lime", "fish sauce", "tamarind paste", "garlic", "green onions"],
+    "substitutions": {
+      "shrimp": ["chicken", "tofu", "mixed vegetables"],
+      "tamarind paste": ["lime juice and brown sugar"]
+    },
+    "dietaryTags": ["gluten-free-option", "dairy-free", "high-protein"],
+    "steps": [
+      "Soak rice noodles in warm water for 20 minutes",
+      "Prepare pad thai sauce with fish sauce, tamarind, and sugar",
+      "Stir-fry shrimp until pink, push to side",
+      "Scramble eggs in the same pan",
+      "Add drained noodles and sauce, toss well",
+      "Add bean sprouts and green onions, serve with peanuts and lime"
+    ],
+    "nutrition": {
+      "calories": 450,
+      "protein": 24,
+      "carbs": 62,
+      "fat": 12,
+      "fiber": 3
+    },
+    "image": "🍜"
+  },
+  {
+    "id": 20,
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "difficulty": "Hard",
+    "cookingTime": 50,
+    "servings": 6,
+    "ingredients": ["chicken breast", "yogurt", "tomato sauce", "heavy cream", "garam masala", "cumin", "turmeric", "ginger", "garlic", "onion", "basmati rice"],
+    "substitutions": {
+      "heavy cream": ["coconut cream", "cashew cream"],
+      "chicken breast": ["paneer", "chickpeas", "tofu"]
+    },
+    "dietaryTags": ["gluten-free", "high-protein"],
+    "steps": [
+      "Marinate chicken in yogurt and spices for 30 minutes",
+      "Grill or bake chicken until charred",
+      "Sauté onion, ginger, and garlic until soft",
+      "Add tomato sauce and spices, simmer for 10 minutes",
+      "Stir in cream and cooked chicken",
+      "Simmer for 10 minutes, serve with basmati rice"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 34,
+      "carbs": 42,
+      "fat": 18,
+      "fiber": 3
+    },
+    "image": "🍛"
+  },
+  {
+    "id": 21,
+    "name": "Avocado Toast with Poached Egg",
+    "cuisine": "International",
+    "difficulty": "Easy",
+    "cookingTime": 15,
+    "servings": 2,
+    "ingredients": ["bread", "avocado", "eggs", "lemon juice", "red pepper flakes", "salt", "olive oil"],
+    "substitutions": {
+      "bread": ["gluten-free bread", "sweet potato toast"],
+      "eggs": ["tofu scramble"]
+    },
+    "dietaryTags": ["vegetarian", "high-protein"],
+    "steps": [
+      "Toast bread until golden brown",
+      "Mash avocado with lemon juice and salt",
+      "Bring water to simmer with vinegar for poaching",
+      "Poach eggs for 3-4 minutes",
+      "Spread avocado on toast",
+      "Top with poached egg, red pepper flakes, and olive oil"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 14,
+      "carbs": 28,
+      "fat": 18,
+      "fiber": 8
+    },
+    "image": "🥑"
+  },
+  {
+    "id": 22,
+    "name": "Miso Soup",
+    "cuisine": "Japanese",
+    "difficulty": "Easy",
+    "cookingTime": 15,
+    "servings": 4,
+    "ingredients": ["miso paste", "tofu", "seaweed", "green onions", "dashi stock", "mushrooms"],
+    "substitutions": {
+      "dashi stock": ["vegetable broth", "chicken broth"],
+      "tofu": ["silken tofu", "firm tofu"]
+    },
+    "dietaryTags": ["vegan", "vegetarian", "gluten-free-option", "dairy-free", "low-calorie"],
+    "steps": [
+      "Bring dashi stock to simmer",
+      "Cut tofu into small cubes",
+      "Rehydrate seaweed in warm water",
+      "Add mushrooms and tofu to broth",
+      "Remove from heat and whisk in miso paste",
+      "Add seaweed and green onions, serve immediately"
+    ],
+    "nutrition": {
+      "calories": 80,
+      "protein": 6,
+      "carbs": 8,
+      "fat": 3,
+      "fiber": 2
+    },
+    "image": "🍵"
+  },
+  {
+    "id": 23,
+    "name": "BBQ Pulled Pork Sandwich",
+    "cuisine": "American",
+    "difficulty": "Hard",
+    "cookingTime": 360,
+    "servings": 8,
+    "ingredients": ["pork shoulder", "bbq sauce", "hamburger buns", "coleslaw", "brown sugar", "paprika", "garlic powder", "onion powder"],
+    "substitutions": {
+      "pork shoulder": ["chicken thighs", "jackfruit for vegan"],
+      "hamburger buns": ["lettuce wraps", "gluten-free buns"]
+    },
+    "dietaryTags": ["high-protein", "dairy-free"],
+    "steps": [
+      "Rub pork with spices and brown sugar",
+      "Slow cook at 275°F for 6 hours until tender",
+      "Shred pork with two forks",
+      "Mix with BBQ sauce",
+      "Toast hamburger buns",
+      "Pile pork on buns and top with coleslaw"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 38,
+      "carbs": 45,
+      "fat": 20,
+      "fiber": 2
+    },
+    "image": "🥪"
+  },
+  {
+    "id": 24,
+    "name": "Falafel Bowl",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Medium",
+    "cookingTime": 35,
+    "servings": 4,
+    "ingredients": ["chickpeas", "parsley", "cilantro", "garlic", "cumin", "tahini", "lemon juice", "cucumber", "tomatoes", "lettuce"],
+    "substitutions": {
+      "chickpeas": ["white beans", "lentils"],
+      "tahini": ["greek yogurt", "hummus"]
+    },
+    "dietaryTags": ["vegan", "vegetarian", "dairy-free", "high-protein"],
+    "steps": [
+      "Blend chickpeas, herbs, garlic, and spices in food processor",
+      "Form mixture into small patties",
+      "Bake at 375°F for 25 minutes, flipping halfway",
+      "Prepare tahini sauce with lemon juice",
+      "Chop vegetables for salad",
+      "Assemble bowls with falafel, vegetables, and sauce"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 16,
+      "carbs": 48,
+      "fat": 14,
+      "fiber": 12
+    },
+    "image": "🧆"
+  },
+  {
+    "id": 25,
+    "name": "Chocolate Chip Banana Bread",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "cookingTime": 65,
+    "servings": 10,
+    "ingredients": ["bananas", "flour", "sugar", "butter", "eggs", "baking soda", "vanilla extract", "chocolate chips", "salt"],
+    "substitutions": {
+      "butter": ["coconut oil", "applesauce"],
+      "eggs": ["flax eggs", "applesauce"],
+      "flour": ["gluten-free flour", "whole wheat flour"]
+    },
+    "dietaryTags": ["vegetarian"],
+    "steps": [
+      "Preheat oven to 350°F and grease loaf pan",
+      "Mash ripe bananas in a large bowl",
+      "Mix in melted butter, eggs, sugar, and vanilla",
+      "Fold in flour, baking soda, and salt",
+      "Stir in chocolate chips",
+      "Pour into pan and bake for 60 minutes until golden"
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 4,
+      "carbs": 42,
+      "fat": 12,
+      "fiber": 2
+    },
+    "image": "🍌"
+  }
+]
